@@ -21,10 +21,10 @@
       })();
     </script>
 
-    <title>CORAL: Consolidating Reasoning with Test-Time Training | NeurIPS 2026</title>
-    <meta name="description" content="CORAL (Consolidating Reasoning with Test-Time Training) — Haotian Wu, Zeming Chen, Hao Zhao, Antoine Bosselut. NeurIPS 2026." />
+    <title>TTT-Consolidate: Consolidating Reasoning with Test-Time Training | NeurIPS 2026</title>
+    <meta name="description" content="TTT-Consolidate (Consolidating Reasoning with Test-Time Training) — Haotian Wu, Zeming Chen, Hao Zhao, Antoine Bosselut. NeurIPS 2026." />
     <meta property="og:type" content="article" />
-    <meta property="og:title" content="CORAL: Consolidating Reasoning with Test-Time Training" />
+    <meta property="og:title" content="TTT-Consolidate: Consolidating Reasoning with Test-Time Training" />
     <meta property="og:description" content="Aggregating parallel reasoning trajectories by consolidating them into parametric memory with test-time training. NeurIPS 2026." />
     <meta property="og:image" content="/images/coral.png" />
 
@@ -110,7 +110,7 @@
       <a class="back" href="/">&larr; Zeming Chen</a>
 
       <p class="venue">NeurIPS 2026</p>
-      <h1>CORAL: Consolidating Reasoning with Test-Time Training</h1>
+      <h1>TTT-Consolidate: Consolidating Reasoning with Test-Time Training</h1>
       <p class="authors">Haotian Wu*, <strong>Zeming Chen*</strong>, Hao Zhao, Antoine Bosselut</p>
       <p class="note">EPFL, Switzerland &middot; *Equal contribution</p>
 
@@ -120,21 +120,21 @@
       </div>
 
       <figure>
-        <img src="/images/coral.png" alt="Overview of CORAL: an inner loop encodes reasoning trajectories into a LoRA reasoning aggregator via an NLL loss, and an outer loop trains it to synthesize the aggregated solution via distillation or RLVR." />
+        <img src="/images/coral.png" alt="Overview of TTT-Consolidate: an inner loop encodes reasoning trajectories into a LoRA reasoning aggregator via an NLL loss, and an outer loop trains it to synthesize the aggregated solution via distillation or RLVR." />
       </figure>
 
       <details>
         <summary>Abstract</summary>
-        <p>Parallel thinking scales inference-time compute by generating multiple reasoning traces for a query and aggregating them to reach a final answer. However, most aggregation algorithms treat each reasoning trajectory independently, ignoring the complementary reasoning sub-processes across the full ensemble of trajectories. To learn from these parallel trajectories, we propose CORAL (Consolidating Reasoning with Test-Time Training), a novel framework for aggregating trajectories by jointly consolidating them into parametric memory using test-time training. Our algorithm meta-learns <em>how to consolidate</em> using nested optimization at training time, where an inner loop encodes reasoning trajectories into a lightweight LoRA adapter, and an outer loop learns meta-parameters for the inner loop such that the consolidation is helpful for the model to synthesize a final solution.</p>
-        <p>As no standard datasets exist for training aggregation methods, we construct a novel <em>OpenParallelThinking</em> corpus composed of 12,810 math problems paired with a mixture of diverse trajectories from six LLMs. Evaluated on challenging mathematics and STEM benchmarks, CORAL consistently outperforms the best aggregation baselines by 20% overall. Importantly, we curate reasoning trajectories at multiple quality levels to simulate the reality of noisy parallel reasoning and demonstrate that CORAL is especially robust to the quality of thinking trajectories and able to learn useful knowledge from entirely wrong solutions. Additionally, CORAL can recover from unsuccessful trajectories and arrive at an improved solution through consolidation as test-time learning, an ability that scales with the number of incorrect trajectories available, while RL further improves the adapted policy's ability to reason over the consolidated trajectories. We will release CORAL and <em>OpenParallelThinking</em> for use in future work on reasoning aggregation.</p>
+        <p>Parallel thinking scales inference-time compute by generating multiple reasoning traces for a query and aggregating them to reach a final answer. However, most aggregation algorithms treat each reasoning trajectory independently, ignoring the complementary reasoning sub-processes across the full ensemble of trajectories. To learn from these parallel trajectories, we propose TTT-Consolidate (Consolidating Reasoning with Test-Time Training), a novel framework for aggregating trajectories by jointly consolidating them into parametric memory using test-time training. Our algorithm meta-learns <em>how to consolidate</em> using nested optimization at training time, where an inner loop encodes reasoning trajectories into a lightweight LoRA adapter, and an outer loop learns meta-parameters for the inner loop such that the consolidation is helpful for the model to synthesize a final solution.</p>
+        <p>As no standard datasets exist for training aggregation methods, we construct a novel <em>OpenParallelThinking</em> corpus composed of 12,810 math problems paired with a mixture of diverse trajectories from six LLMs. Evaluated on challenging mathematics and STEM benchmarks, TTT-Consolidate consistently outperforms the best aggregation baselines by 20% overall. Importantly, we curate reasoning trajectories at multiple quality levels to simulate the reality of noisy parallel reasoning and demonstrate that TTT-Consolidate is especially robust to the quality of thinking trajectories and able to learn useful knowledge from entirely wrong solutions. Additionally, TTT-Consolidate can recover from unsuccessful trajectories and arrive at an improved solution through consolidation as test-time learning, an ability that scales with the number of incorrect trajectories available, while RL further improves the adapted policy's ability to reason over the consolidated trajectories. We will release TTT-Consolidate and <em>OpenParallelThinking</em> for use in future work on reasoning aggregation.</p>
       </details>
 
-      <object class="viewer" data="coral-neurips-2026.pdf#view=FitH" type="application/pdf" aria-label="CORAL paper PDF">
+      <object class="viewer" data="coral-neurips-2026.pdf#view=FitH" type="application/pdf" aria-label="TTT-Consolidate paper PDF">
         <p>Your browser cannot display the PDF inline. <a href="coral-neurips-2026.pdf">Open the PDF</a> instead.</p>
       </object>
 
       <h2>BibTeX</h2>
-      <pre><code>@inproceedings{wu2026coral,
+      <pre><code>@inproceedings{wu2026tttconsolidate,
   title     = {Consolidating Reasoning with Test-Time Training},
   author    = {Wu, Haotian and Chen, Zeming and Zhao, Hao and Bosselut, Antoine},
   booktitle = {Advances in Neural Information Processing Systems},

@@ -2,10 +2,10 @@
   "newsItems": [
     {
       "date": "Sep 2026",
-      "content": "🔥 Our new work \"CORAL\" on Consolidating Reasoning with Test-Time Training is accepted by NeurIPS 2026!",
+      "content": "🔥 Our new work \"TTT-Consolidate\" on Consolidating Reasoning with Test-Time Training is accepted by NeurIPS 2026!",
       "links": [
         {
-          "text": "CORAL",
+          "text": "TTT-Consolidate",
           "url": "/papers/coral/index.html"
         }
       ]
